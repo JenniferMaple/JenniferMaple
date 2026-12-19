@@ -1,16 +1,22 @@
-## Hi there 👋
+# Greetings, I'm JenniferMaple
 
-<!--
-**JenniferMaple/JenniferMaple** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Stay curious. Full-stack engineer.
 
-Here are some ideas to get you started:
+> Hi! I'm a graphics programmer. Coding in Python & SQL. Loves mechanical keyboards. ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a full-stack engineer. Learning by breaking. Based in Greece.
+
+**What do you work with?**
+SQL, JavaScript, TypeScript & Next.js, Python, Go & Rust, Swift, Python & FastAPI, C++.
+
+**Which languages do you speak?**
+Speaks Romanian.
+
+**What are you working on right now?**
+Learning Zig and Dart; Exploring CLI design.
+
+**What do you do outside of code?**
+Never far from home labs. Always up for a good book recommendation.
+
+_Cheers!_
